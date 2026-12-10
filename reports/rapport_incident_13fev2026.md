@@ -9,7 +9,7 @@
 ## 1. RÉSUMÉ EXÉCUTIF
 
 Détection d'une compromission SSH suite à une attaque par force brute réussie.  
-L'attaquant a réussi à s'authentifier après [NOMBRE] tentatives échouées,  
+L'attaquant a réussi à s'authentifier après plusieurs tentatives échouées,  
 déclenchant une alerte CRITICAL dans le SIEM Splunk.  
 
 **Impact** : Aucun (système honeypot isolé du réseau de production)  

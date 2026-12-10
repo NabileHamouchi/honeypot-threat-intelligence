@@ -4,7 +4,7 @@
 > tâches répétitives en SOC et réduire le temps de triage
 
 [![Python](https://img.shields.io/badge/Python-3.8+-blue)]()
-[![Status](https://img.shields.io/badge/Status-Production--Ready-success)]()
+[![Statut](https://img.shields.io/badge/Statut-Termin%C3%A9-success)]()
 
 ---
 
@@ -117,28 +117,12 @@ Saved to: ip_bulk_analysis.csv
 
 ---
 
-## 📊 Impact en SOC Réel
-
-| Tâche | Sans scripts | Avec scripts | Gain/jour |
-|-------|-------------|--------------|-----------|
-| Check 50 IPs | 250 min | 25 min | **3h45** |
-| Triage 30 alertes | 900 min | 60 min | **14h** |
-| Analyse 10 emails phishing | 100 min | 5 min | **1h35** |
-| Documentation 5 incidents | 300 min | 75 min | **3h45** |
-| **TOTAL** | **1 550 min** | **165 min** | **~23h/jour** |
-
----
-
 ## 🚀 Installation
 ```bash
 cd soc-toolkit
 
 # Installer les dépendances
 pip install -r requirements.txt
-
-# Configurer la clé API
-cp .env.example .env
-# Éditer .env et ajouter ta clé AbuseIPDB
 ```
 
 ---

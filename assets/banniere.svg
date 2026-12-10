@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 340" width="1280" height="340" font-family="Inter, Segoe UI, Helvetica Neue, Arial, sans-serif"><defs><linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0F2E24"/><stop offset="1" stop-color="#0B1F19"/></linearGradient>
+<radialGradient id="r1" cx="0.85" cy="0.1" r="0.6"><stop offset="0" stop-color="#3DDC97" stop-opacity="0.16"/><stop offset="1" stop-color="#3DDC97" stop-opacity="0"/></radialGradient></defs>
+<rect width="1280" height="340" rx="24" fill="url(#g1)"/><rect width="1280" height="340" rx="24" fill="url(#r1)"/>
+<g opacity="0.07" stroke="#3DDC97"><line x1="0" y1="0" x2="0" y2="340"/><line x1="64" y1="0" x2="64" y2="340"/><line x1="128" y1="0" x2="128" y2="340"/><line x1="192" y1="0" x2="192" y2="340"/><line x1="256" y1="0" x2="256" y2="340"/><line x1="320" y1="0" x2="320" y2="340"/><line x1="384" y1="0" x2="384" y2="340"/><line x1="448" y1="0" x2="448" y2="340"/><line x1="512" y1="0" x2="512" y2="340"/><line x1="576" y1="0" x2="576" y2="340"/><line x1="640" y1="0" x2="640" y2="340"/><line x1="704" y1="0" x2="704" y2="340"/><line x1="768" y1="0" x2="768" y2="340"/><line x1="832" y1="0" x2="832" y2="340"/><line x1="896" y1="0" x2="896" y2="340"/><line x1="960" y1="0" x2="960" y2="340"/><line x1="1024" y1="0" x2="1024" y2="340"/><line x1="1088" y1="0" x2="1088" y2="340"/><line x1="1152" y1="0" x2="1152" y2="340"/><line x1="1216" y1="0" x2="1216" y2="340"/><line x1="1280" y1="0" x2="1280" y2="340"/><line x1="0" y1="0" x2="1280" y2="0"/><line x1="0" y1="64" x2="1280" y2="64"/><line x1="0" y1="128" x2="1280" y2="128"/><line x1="0" y1="192" x2="1280" y2="192"/><line x1="0" y1="256" x2="1280" y2="256"/><line x1="0" y1="320" x2="1280" y2="320"/></g>
+<line x1="72" y1="78" x2="104" y2="78" stroke="#3DDC97" stroke-width="2"/>
+<text x="116" y="83" fill="#3DDC97" font-size="15" font-weight="700" letter-spacing="3">DÉTECTION · SIEM · AUTOMATISATION</text>
+<text x="72" y="158" fill="#FFFFFF" font-size="56" font-weight="800" letter-spacing="-1">Honeypot Threat Intelligence</text>
+<text x="72" y="214" fill="#3DDC97" font-size="28" font-weight="700">Détection d'attaques SSH sur le cloud, supervisée dans Splunk.</text>
+<rect x="72" y="252" width="300" height="44" rx="22" fill="#3DDC97"/>
+<text x="222" y="280" fill="#0B1F19" font-size="17" font-weight="700" text-anchor="middle">Cowrie · Splunk · GCP · Python</text>
+<text x="392" y="280" fill="#A7C4B8" font-size="16">48 h de collecte en conditions réelles</text>
+<circle cx="1140" cy="170" r="78" fill="none" stroke="#3DDC97" stroke-width="3"/>
+<circle cx="1140" cy="170" r="66" fill="#E9F7EF"/>
+<text x="1140" y="190" fill="#0B1F19" font-size="56" font-weight="800" text-anchor="middle" letter-spacing="-2">NH</text>
+</svg>
